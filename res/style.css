@@ -109,10 +109,13 @@ footer {
     background: #1c1c1c;
     padding: 12px 18px;
     border-radius: 8px;
+    text-align: center;
     cursor: pointer;
     display: inline-block;
     transition: background 0.2s ease;
     user-select: none;
+    margin-left: 0px;
+    margin-right: 0px;
     }
       
 .wallet-address:hover {
