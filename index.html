@@ -20,15 +20,15 @@
   <!--Custom CSS-->
   <link rel="stylesheet" href="/res/style.css">
 </head>
-<body>
+<body style="background: url('./res/images/background.JPG') no-repeat center fixed; background-size:cover">
 
   <!-- Hero -->
   <section class="hero">
     <div data-aos="zoom-in" class="animate__animated animate__fadeInDown">
       <h1 class="display-2 fw-bold">$GRZLY 🚀🐻</h1>
-      <p class="lead" style="padding-bottom: 50px; text-align: center; ">The Space Grizzly Movement Has Lifted Off ✨</p>
+      <p class="lead" style="padding-bottom: 50px; text-align: center;">The Space Grizzly Movement Has Lifted Off ✨</p>
       <!-- Placeholder for mascot/hero image -->
-      <img src="/res/images/grlzy.jpeg" alt="Space Grizzly Mascot" class="logo-img">
+      <video autoplay muted loop playsinline src="/res/images/hero.mp4" class="logo-img"></video>
       <div style="padding-top: 50px;">
         <a href="https://phantom.com/tokens/solana/5EMNNyUKEVdepbSBbMahdXAVA8X4QzHiVLzKv7Anpump?referralId=2c21dnzq8v2" class="btn phantom-button"><img src="/res/images/Phantom_SVG_Icon.svg" class="phantom-logo" alt="">Buy on Phantom</a>
         <div class="social-buttons paddin">
@@ -47,7 +47,7 @@
 
       <h2 style="padding-top: 30px;">Contract Address</h2>
       <div class="wallet-container">
-        <span id="walletAddress" class="wallet-address">5EMNNyUKEVdepbSBbMahdXAVA8X4QzHiVLzKv7Anpump</span>
+       <span id="walletAddress" class="wallet-address">5EMNNyUKEVdepbSBbMahdXAVA8X4QzHiVLzKv7Anpump</span>
       </div>
       <div id="copyConfirmation" class="copy-confirmation">Copied!</div>
     </div> 
@@ -58,9 +58,16 @@
   <!-- About -->
   <section class="section text-center">
     <div class="container" data-aos="fade-up">
-      <h2 class="mb-4" style="color: #ff9800;">Welcome to Space Grizzly</h2>
-      <p class="lead">What started as a fun idea has turned into something much bigger — thanks to YOU, our unstoppable community. 💯 Together, we’ve created a movement that’s only just getting started.</p>
-      <!-- Placeholder for about graphic -->
+      <section class="video-section">
+        <video autoplay muted loop playsinline>
+          <source src="/res/images/clip2.mp4" type="video/mp4">
+        </video>
+        <div class="overlay"></div>
+        <div class="content">
+          <h2 class="mb-4" style="color: #ff9800;">Welcome to Space Grizzly</h2>
+          <p class="lead">What started as just a wild, late night idea has EXPLODED into a full-blown cosmic movement. 🔥 And it’s ALL thanks to YOU — the fearless, unstoppable GRIZZLYNAUTS. 💯💪 Together we’re not just building a project… we’re igniting a revolution that’s only just blasting off. This is bigger than hype. This is history in the making. ✨ The journey has begun. The roar is echoing through the cosmos. ✨</p>
+        </div>
+      </section>
     </div>
   </section>
 
@@ -69,46 +76,29 @@
     <div class="container" data-aos="fade-up">
       <h2 class="mb-5" style="color: #ff9800;">Why Space Grizzly?</h2>
       <div class="row justify-content-center">
-        <div class="col-md-3 highlight-card">✅ 100% Community-Owned + Driven</div>
-        <div class="col-md-3 highlight-card">✅ NFTs Already 50% Complete 🖼️</div>
-        <div class="col-md-3 highlight-card">✅ Listed on 15+ Platforms 🔥</div>
+        <div class="col-md-3 highlight-card">✅ Bold Identity – A unique, memorable character leading a movement that stands out in the meme coin universe.</div>
+        <div class="col-md-3 highlight-card">✅ Community-First – 100% organic growth with an engaged and roaring base of Grizzlynauts. 🖼️</div>
+        <div class="col-md-3 highlight-card">✅ Strong Branding – Retro space exploration vibes fused with modern meme culture for mass appeal 🔥</div>
+        <div class="col-md-3 highlight-card">✅ Zero Tax, Clean Launch – Simple and fair tokenomics, no hidden traps.</div>
+        <div class="col-md-3 highlight-card">✅ Active Momentum – Already listed on multiple sites, gaining traction faster than expected 🖼️</div>
+        <div class="col-md-3 highlight-card">✅ Scalable Vision – Room to expand into NFTs, gaming, and beyond 🔥</div>
+        <div class="col-md-3 highlight-card">✅ Cultural Energy – Merges crypto culture with a universal mascot: the fearless bear</div>
+        <div class="col-md-3 highlight-card">✅ Transparency & Fun – Movement built on honesty, humor, and community entertainment 🖼️</div>
+        <div class="col-md-3 highlight-card">✅ Growth Potential – Early adopters are joining at the ground floor of a cosmic journey 🔥</div>
+        <div class="col-md-3 highlight-card">✅ The Journey Has Just Begun – A brand that inspires adventure, imagination, and possibility 🔥</div>
       </div>
     </div>
   </section>
 
   <!-- Tokenomics Section -->
-<section id="tokenomics" class="py-5 bg-black text-white">
-    <div class="container">
-      <h2 class="text-center mb-5" style="color: #ff9800;">📊 Tokenomics</h2>
-      <div class="row align-items-center justify-content-center">
-        
-        <!-- Chart -->
-        <div class="col-md-6 text-center">
-          <canvas id="tokenomicsChart" style="max-width: 300px; margin: auto;"></canvas>
-        </div>
-  
-        <!-- Legend Text -->
-        <div class="col-md-6">
-          <ul class="list-unstyled fs-5">
-            <li>🟣 <strong>40%</strong> – Community & Rewards</li>
-            <li>🔵 <strong>25%</strong> – Liquidity Pool</li>
-            <li>🟡 <strong>15%</strong> – Team (Locked 12 months)</li>
-            <li>🟢 <strong>10%</strong> – Marketing</li>
-            <li>🟠 <strong>10%</strong> – Partnerships & Advisors</li>
-          </ul>
-        </div>
+  <section id="tokenomics" class="py-5 text-white">
+    <div class="container text-center" data-aos="fade-up" data-aos-delay="200">
+      <h2 class="mb-5" style="color: #ff9800;">📊 Tokenomics</h2>
+      <div class="tokenomics-img-wrapper">
+        <img src="/res/images/Tokenomics.JPG" alt="Tokenomics" class="tokenomics-img">
       </div>
     </div>
-  </section>
-  
-  <!-- Chart.js CDN -->
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-  
-  <script>
-    
-  </script>
-  
-  
+  </section>  
   
 
   <!--RoadMap-->
@@ -136,11 +126,9 @@
   
 
   <!-- Closing -->
-  <section class="section text-center bg-black">
+  <section class="section text-center">
     <div class="container" data-aos="zoom-in">
-      <h2 style="color: #ff9800;">The Journey Has Just Begun 🌌</h2>
-      <p class="lead">We had no idea this project would take off like this… but now the Space Grizzly movement is alive and roaring. The bear has entered the cosmos, and there’s no turning back.</p>
-      <h4 class="mt-4">💥 The Space Grizzly movement is just getting started. Who would’ve thought?!</h4>
+      <img src="/res/images/cta.JPG" alt="closing" class="tokenomics-img">
     </div>
   </section>
 
